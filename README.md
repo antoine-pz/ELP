@@ -19,6 +19,6 @@ Il faut faire une première version `func minimaxSeq(board, depth)` qui impléme
 
 Il faut se renseigner sur les goroutines et tester la parallélisation d'abord au niveau de la racine et éviter de descendre trop bas au début (fixer la depth).
 
-## 4) Comparaisons
+## 4) Comparaisons
 
 Comparer les temps d'exécutions entre `minimaxSeq` et la version parallèle sur des positions données en faisant varier la profondeur.
