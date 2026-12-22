@@ -1,6 +1,6 @@
 # Journal de Bord
 
-*PS (pour M.Frenot) : Je sais qu'en principe il ne faut pas faire de journal de bord parce que l'historique des commits sur github sert déjà à ça...
+*PS : Je sais qu'en principe il ne faut pas faire de journal de bord parce que l'historique des commits sur github sert déjà à ça...
 Mais bon c'est quand même pratique pour directement savoir où on s'est arrêté et ce qu'on projette de faire ensuite*
 
 ## 22 décembre 2026
